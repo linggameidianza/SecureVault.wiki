@@ -1,5 +1,5 @@
 ### SecureVault
-- [[Home]]
+- [[SecureVault]]
 - [[Installation]]
 - [[Features]]
 - [[Infographic]]
