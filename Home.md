@@ -9,6 +9,11 @@ SecureVault keeps your accounts, passwords, secure notes, and tasks encrypted on
 - **Platform:** Android 8.0 (API 26) and up
 - **UI language:** English (US)
 
+## Overview infographic
+[![SecureVault infographic](https://raw.githubusercontent.com/linggameidianza/SecureVault/main/docs/infografis/securevault-infografis.png)](https://github.com/linggameidianza/SecureVault/wiki/Infographic)
+
+Full size on the [[Infographic]] page · also as [PDF](https://github.com/linggameidianza/SecureVault/blob/main/docs/infografis/securevault-infografis.pdf).
+
 ## Pages
 - [[Installation]]
 - [[Features]]
