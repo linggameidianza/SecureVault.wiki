@@ -12,6 +12,7 @@ SecureVault keeps your accounts, passwords, secure notes, and tasks encrypted on
 ## Pages
 - [[Installation]]
 - [[Features]]
+- [[Infographic]]
 - [[Security Model]]
 - [[Backup and Restore]]
 - [[Breach Check]]

@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Features]]
+- [[Infographic]]
 - [[Security Model]]
 - [[Backup and Restore]]
 - [[Breach Check]]
